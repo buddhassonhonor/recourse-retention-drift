@@ -1,0 +1,27 @@
+# Ignore everything by default
+*
+
+# Allowlist specific directories
+!src/
+!src/**
+!scripts/
+!scripts/**
+!runs/
+!runs/**
+!evidence/
+!evidence/**
+!figures/
+!figures/**
+!data/
+!data/README.md
+
+# Allowlist specific files
+!README.md
+!requirements.txt
+!.gitignore
+!.gitattributes
+
+# Explicitly ignore common noise within allowlisted dirs
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,33 @@
+Dataset,Learner,Model,N,Retention (%),Accuracy (%),AUC (%),Train Time (s)
+Adult,CART,B0 Standard Retrain,30,89.0 +/- 5.4,83.8 +/- 0.3,87.9 +/- 0.3,0.081 +/- 0.006
+Adult,CART,RRWR W=5,30,99.4 +/- 0.3,83.9 +/- 0.3,87.6 +/- 0.3,0.096 +/- 0.006
+Adult,HistGradientBoosting,B0 Standard Retrain,30,83.4 +/- 3.5,86.6 +/- 0.2,92.2 +/- 0.2,1.872 +/- 0.281
+Adult,HistGradientBoosting,RRWR W=5,30,99.1 +/- 0.2,86.4 +/- 0.3,92.1 +/- 0.2,1.642 +/- 0.126
+Adult,LogisticRegression,B0 Standard Retrain,30,59.4 +/- 5.4,84.6 +/- 0.2,90.2 +/- 0.2,0.185 +/- 0.010
+Adult,LogisticRegression,RRWR W=5,30,86.2 +/- 6.5,84.2 +/- 0.3,89.9 +/- 0.3,0.216 +/- 0.013
+Adult,RandomForest,B0 Standard Retrain,30,47.9 +/- 5.5,84.0 +/- 0.2,89.8 +/- 0.2,0.657 +/- 0.041
+Adult,RandomForest,RRWR W=5,30,75.2 +/- 4.9,84.5 +/- 0.2,89.8 +/- 0.2,0.691 +/- 0.035
+Bank Marketing,CART,B0 Standard Retrain,30,49.3 +/- 8.1,89.4 +/- 0.2,79.4 +/- 1.2,0.009 +/- 0.000
+Bank Marketing,CART,RRWR W=5,30,99.2 +/- 0.4,87.6 +/- 1.5,75.9 +/- 1.5,0.010 +/- 0.000
+Bank Marketing,HistGradientBoosting,B0 Standard Retrain,30,45.9 +/- 4.1,89.6 +/- 0.3,89.6 +/- 0.9,1.137 +/- 0.019
+Bank Marketing,HistGradientBoosting,RRWR W=5,30,100.0 +/- 0.0,88.4 +/- 1.0,88.6 +/- 1.2,1.127 +/- 0.032
+Bank Marketing,LogisticRegression,B0 Standard Retrain,30,21.2 +/- 4.0,89.8 +/- 0.3,87.7 +/- 1.1,0.015 +/- 0.001
+Bank Marketing,LogisticRegression,RRWR W=5,30,96.7 +/- 1.1,86.3 +/- 1.8,85.5 +/- 1.5,0.016 +/- 0.001
+Bank Marketing,RandomForest,B0 Standard Retrain,30,3.5 +/- 0.7,89.2 +/- 0.1,88.5 +/- 0.8,0.138 +/- 0.001
+Bank Marketing,RandomForest,RRWR W=5,30,98.1 +/- 1.0,88.1 +/- 1.2,85.1 +/- 1.3,0.147 +/- 0.001
+COMPAS,CART,B0 Standard Retrain,30,60.8 +/- 5.9,65.0 +/- 1.0,69.7 +/- 0.9,0.005 +/- 0.000
+COMPAS,CART,RRWR W=5,30,99.7 +/- 0.2,64.4 +/- 1.0,67.9 +/- 0.8,0.005 +/- 0.000
+COMPAS,HistGradientBoosting,B0 Standard Retrain,30,58.6 +/- 5.3,66.4 +/- 0.7,71.3 +/- 0.7,1.151 +/- 0.039
+COMPAS,HistGradientBoosting,RRWR W=5,30,100.0 +/- 0.0,65.6 +/- 0.7,70.0 +/- 0.7,1.140 +/- 0.030
+COMPAS,LogisticRegression,B0 Standard Retrain,30,26.7 +/- 3.5,65.4 +/- 0.9,70.3 +/- 1.2,0.009 +/- 0.000
+COMPAS,LogisticRegression,RRWR W=5,30,88.8 +/- 2.0,60.2 +/- 1.4,69.0 +/- 1.2,0.008 +/- 0.001
+COMPAS,RandomForest,B0 Standard Retrain,30,51.0 +/- 5.6,66.7 +/- 0.7,72.0 +/- 0.8,0.140 +/- 0.005
+COMPAS,RandomForest,RRWR W=5,30,99.7 +/- 0.2,64.7 +/- 1.0,70.2 +/- 0.7,0.142 +/- 0.003
+German Credit,CART,B0 Standard Retrain,30,78.5 +/- 3.1,70.2 +/- 0.7,70.0 +/- 1.0,0.002 +/- 0.000
+German Credit,CART,RRWR W=5,30,99.8 +/- 0.4,70.6 +/- 0.8,69.0 +/- 1.4,0.003 +/- 0.000
+German Credit,HistGradientBoosting,B0 Standard Retrain,30,70.8 +/- 2.3,74.3 +/- 0.7,76.8 +/- 1.0,0.943 +/- 0.026
+German Credit,HistGradientBoosting,RRWR W=5,30,100.0 +/- 0.0,74.0 +/- 0.8,75.5 +/- 1.1,1.027 +/- 0.030
+German Credit,LogisticRegression,B0 Standard Retrain,30,72.2 +/- 2.5,74.5 +/- 0.8,77.5 +/- 0.9,0.012 +/- 0.000
+German Credit,LogisticRegression,RRWR W=5,30,99.3 +/- 0.3,72.7 +/- 0.6,75.4 +/- 1.0,0.012 +/- 0.000
+German Credit,RandomForest,B0 Standard Retrain,30,91.3 +/- 1.4,73.3 +/- 0.5,78.6 +/- 1.0,0.069 +/- 0.000
+German Credit,RandomForest,RRWR W=5,30,100.0 +/- 0.0,70.2 +/- 0.1,76.8 +/- 1.1,0.071 +/- 0.000

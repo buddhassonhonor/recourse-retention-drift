@@ -1,0 +1,17 @@
+test_family,dataset,n,metric,mean_delta,p_value
+main_moderate_drift,Adult,10,retention_delta_pp,12.23333333333333,0.002926829268292683
+main_moderate_drift,Adult,10,accuracy_delta_pp,0.1445623342175062,0.3521951219512195
+main_moderate_drift,COMPAS,10,retention_delta_pp,42.9,0.002926829268292683
+main_moderate_drift,COMPAS,10,accuracy_delta_pp,-1.6734221192819934,0.006829268292682927
+main_moderate_drift,German Credit,10,retention_delta_pp,19.052065191887294,0.002926829268292683
+main_moderate_drift,German Credit,10,accuracy_delta_pp,-0.7999999999999996,0.24292682926829268
+main_moderate_drift,Bank Marketing,10,retention_delta_pp,54.966666666666676,0.002926829268292683
+main_moderate_drift,Bank Marketing,10,accuracy_delta_pp,-2.274336283185842,0.002926829268292683
+single_drift_all_ratios,Adult,30,retention_delta_pp,11.999999999999998,4.9999750001249995e-06
+single_drift_all_ratios,Adult,30,accuracy_delta_pp,0.22767462422634727,0.012154939225303873
+single_drift_all_ratios,COMPAS,30,retention_delta_pp,39.74444444444445,4.9999750001249995e-06
+single_drift_all_ratios,COMPAS,30,accuracy_delta_pp,-1.5634047481181241,4.9999750001249995e-06
+single_drift_all_ratios,German Credit,30,retention_delta_pp,16.92299606287625,4.9999750001249995e-06
+single_drift_all_ratios,German Credit,30,accuracy_delta_pp,-0.933333333333333,0.021449892750536246
+single_drift_all_ratios,Bank Marketing,30,retention_delta_pp,54.566666666666656,4.9999750001249995e-06
+single_drift_all_ratios,Bank Marketing,30,accuracy_delta_pp,-1.9764011799410028,4.9999750001249995e-06

@@ -1,0 +1,5 @@
+Dataset,N,Simple + Unconstrained Ret (%),Centroid + Unconstrained Ret (%),Simple + WRR Ret (%),Centroid + WRR Ret (%)
+Adult,30,87.1 ± 6.5,91.3 ± 6.4,99.1 ± 0.6,98.2 ± 2.6
+COMPAS,30,59.6 ± 5.6,67.5 ± 7.0,99.4 ± 0.3,99.4 ± 0.4
+German Credit,30,82.4 ± 2.8,92.1 ± 2.8,99.4 ± 0.3,99.7 ± 0.3
+Bank Marketing,30,44.8 ± 3.7,57.2 ± 6.4,99.3 ± 0.6,99.9 ± 0.1
